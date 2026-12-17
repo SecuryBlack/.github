@@ -1,44 +1,36 @@
 # SecuryBlack
- 
-**The monitoring dashboard for freelancers and small teams managing
-infrastructure across multiple clients.**
- 
+
+**Your own cloud, on your own VPS.** SecuryBlack deploys your apps from
+GitHub, protects the server and monitors it, from one dashboard. You bring
+the server and pay your provider a fixed price.
+
 🌐 Website: https://securyblack.com
 
-🦀 Open source agent: https://oxipulse.dev
- 
 ---
- 
-SecuryBlack brings together everything you need to keep client
-infrastructure alive in one place:
- 
-- **Uptime monitoring** for all your client websites
-- **Internal server metrics** via OxiPulse, our open source Rust agent
-- **Heartbeat checks** for backups and cron jobs
-- **Continuous breach scanning** for client emails
- 
-Built for the freelancer or small agency managing 5–30 client environments
-who needs results without assembling a stack of free tools.
- 
-## Why SecuryBlack
- 
-Free self-hosted tools work great for one server. They break down at ten.
-Maintaining 15 instances of Uptime Kuma, juggling six dashboards, and
-finding out from a client that their site went down on Sunday — that's
-the problem we built this to fix.
- 
-→ One account. One dashboard. All your clients.
- 
+
+## What it does
+
+- **Deploys from GitHub** to your own VPS
+- **Security audits** with the exact command to fix each finding
+- **Encrypted backups**
+- **Uptime and heartbeat checks** for sites, backups and cron jobs
+- **Server metrics** over OpenTelemetry
+
+BYOS, Bring Your Own Server: Hetzner, OVH, Contabo or any Linux VPS.
+
+## Open source agents
+
+The agents that run on your server are open source and written in Rust.
+
+- [OxiPulse](https://oxipulse.dev): host metrics (CPU, memory, disk, network) to any OTLP backend
+- [FerroSentry](https://ferrosentry.dev): read-only security audit of the host
+- [Nexus Agent](https://github.com/SecuryBlack/nexus-agent): the tunnel between your server and SecuryBlack
+
 ## Get started
- 
-Sign up for free at [securyblack.com](https://securyblack.com).
- 
-## Open source
- 
-Our monitoring agent [OxiPulse](https://oxipulse.dev) is fully open source,
-written in Rust, and ships as a single binary with no dependencies.
- 
+
+Free during the beta. Sign up at [securyblack.com](https://securyblack.com).
+
 ---
- 
-Built by [Mikel](https://www.linkedin.com/in/mikel-campo-ezpeleta/) — solo founder, building
+
+Built by [Mikel](https://www.linkedin.com/in/mikel-campo-ezpeleta/), solo founder, building
 in public.
