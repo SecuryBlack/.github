@@ -58,8 +58,13 @@ sensitive thing we publish:
 
   | Key | ed25519 public key (hex) |
   |---|---|
-  | `sb-release-primary` | `63bdcfefaa2dd72c1f78b2b0d95605af6338a2be62f86d0986260835de9c2b6e` |
-  | `sb-release-backup` | `3dc555627fb5c079517c7f21fe3858d148aceb3fd6a1b4fb1b02f04bd0cbe17c` |
+  | `sb-release-primary` | `13bc271d386dd7e1cc28e4e16244faa83487deb5e476535a7bf4caf477bfbaa4` |
+  | `sb-release-backup` | `7b20d01ba7758812a849ba7808f564a38ebb2409ca8f8f677aa41919f3177d5c` |
+
+  These keys replaced the original pair on 2026-12-19 (the old private keys
+  were lost, not leaked). Agent versions released before that date were
+  signed with the old pair and cannot update themselves to newer ones:
+  reinstall once with the install script.
 
   The source of truth is `VERIFYING_KEYS` in
   [`sb-agent-core/src/updater.rs`](https://github.com/SecuryBlack/sb-agent-core/blob/master/src/updater.rs).
@@ -69,7 +74,7 @@ sensitive thing we publish:
 To check an archive yourself:
 
 ```bash
-echo 63bdcfefaa2dd72c1f78b2b0d95605af6338a2be62f86d0986260835de9c2b6e | xxd -r -p > sb-release.pub
+echo 13bc271d386dd7e1cc28e4e16244faa83487deb5e476535a7bf4caf477bfbaa4 | xxd -r -p > sb-release.pub
 zipsign verify tar oxipulse-x86_64-unknown-linux-gnu.tar.gz sb-release.pub \
   --context oxipulse-x86_64-unknown-linux-gnu.tar.gz
 ```
