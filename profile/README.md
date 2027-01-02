@@ -22,8 +22,8 @@ BYOS, Bring Your Own Server: Hetzner, OVH, Contabo or any Linux VPS.
 
 The agents that run on your server are open source and written in Rust.
 
-- [OxiPulse](https://oxipulse.dev): host metrics (CPU, memory, disk, network) to any OTLP backend
-- [FerroSentry](https://ferrosentry.dev): read-only security audit of the host
+- [OxiPulse](https://securyblack.com/en/agents/oxipulse): host metrics (CPU, memory, disk, network) to any OTLP backend
+- [FerroSentry](https://securyblack.com/en/agents/ferrosentry): read-only security audit of the host
 - [Nexus Agent](https://github.com/SecuryBlack/nexus-agent): the tunnel between your server and SecuryBlack
 
 ## Get started
